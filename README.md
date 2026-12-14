@@ -14,6 +14,8 @@
   <a href="https://huggingface.co/datasets/DavidPigeon/AudioGram"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue"></a>
 </p>
 
+![AudioGram at a glance. Models write Python programs to synthesize sounds and read numerical spectrograms to understand them. The chart compares model performance across 12 tasks.](assets/teaser.png)
+
 ## 📢 News
 
 - **[2026-12-14]** Explore the [interactive demos](https://david-pigeon.github.io/audiogram_proj_page/) or download the [618 benchmark cases and model outputs](https://huggingface.co/datasets/DavidPigeon/AudioGram). The dataset includes complete submissions from 13 models.
