@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiogram-bench"
+version = "0.1.0"
+description = "Official evaluation code and task interfaces for AudioGram"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==1.26.4", "scipy", "soundfile", "librosa>=0.10", "zhconv==1.4.3",
+  "torch==2.8.0", "torchaudio==2.8.0", "torchvision==0.23.0", "torchmetrics==1.8.2",
+  "transformers==4.57.6", "accelerate", "sentencepiece", "safetensors", "onnxruntime",
+  "funasr==1.2.7", "modelscope==1.37.1", "pyloudnorm", "swift-f0==0.3.0", "xgboost",
+  "audiobox-aesthetics", "torchlibrosa==0.1.0", "PyYAML", "muq==0.1.0",
+  "essentia==2.1b6.dev1389", "opencc-python-reimplemented==0.1.7", "s3prl==0.4.18",
+  "pytorch-lightning==2.5.5", "lightning==2.5.5", "deprecated", "wandb==0.22.0", "einops", "pretty-midi", "mido", "miditoolkit", "mir-eval",
+  "setuptools>=68,<81", "pyworld==0.3.5", "pydub", "pandas", "timm==1.0.32",
+  "scikit-learn", "matplotlib", "tensorboard", "tqdm", "packaging"
+]
+
+[project.scripts]
+audiogram = "audiogram.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["audiogram", "audiogram.*"]
+
+[tool.setuptools.package-data]
+"audiogram.metrics" = ["*.patch"]
