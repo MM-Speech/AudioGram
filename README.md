@@ -65,8 +65,6 @@ Both tables use the [overall ranking](https://david-pigeon.github.io/audiogram_p
 | 22 | GLM 5.3 Flash | 33.74 | 27.15 | 31.46 | 32.98 | 40.14 | 35.11 | 35.59 |
 | 23 | Step 5 | 26.80 | 28.64 | 26.52 | 28.57 | 27.61 | 30.44 | 19.04 |
 
-≈ marks text-to-music scores estimated from aggregate metrics. For these entries, MuQ similarity was clipped after averaging.
-
 ### Reading
 
 [Compare model predictions with the reference annotations](https://david-pigeon.github.io/audiogram_proj_page/#reading)
