@@ -18,7 +18,7 @@
 
 ## 📢 News
 
-- **[2026-12-14]** Explore the [interactive demos](https://david-pigeon.github.io/audiogram_proj_page/) or download the [618 benchmark cases and model outputs](https://huggingface.co/datasets/DavidPigeon/AudioGram). The dataset includes complete submissions from 13 models.
+- **[2026-12-14]** We released the [**benchmark**](https://huggingface.co/datasets/DavidPigeon/AudioGram/tree/main/audio_bench), [**evaluation code**](https://github.com/MM-Speech/AudioGram), together with our [**project page**](https://david-pigeon.github.io/audiogram_proj_page/).
 
 ## 🧩 Overview
 
