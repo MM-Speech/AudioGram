@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MM-Speech/AudioGram/blob/main/assets/AudioGram_v1.pdf"><img alt="Paper" src="https://img.shields.io/badge/Paper-PDF-b31b1b?logo=arxiv&logoColor=red"></a>
+  <a href="https://arxiv.org/abs/2612.22854"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv%3A2612.22854-b31b1b?logo=arxiv&logoColor=red"></a>
   <a href="https://david-pigeon.github.io/audiogram_proj_page/"><img alt="Project Page" src="https://img.shields.io/badge/%F0%9F%8C%90%20Project%20Page-Website-8A2BE2"></a>
   <a href="https://huggingface.co/datasets/DavidPigeon/AudioGram"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-blue"></a>
 </p>
