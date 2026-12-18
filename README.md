@@ -202,7 +202,7 @@ If you use AudioGram in your research, please cite our paper.
   author={Pan, Changhao and Pu, Xueyi and Chen, Yifu and Li, Ruiqi and
           Zhang, Yu and Li, Tianxiang and Wang, Chun and Ji, Shengpeng and
           Zhou, Zhuan and Lei, Ke and Zhao, Zhou},
-  journal={},
+  journal={arXiv preprint arXiv:2612.22854},
   year={2026}
 }
 ```
